@@ -1,0 +1,114 @@
+{
+  "employees": [
+    {
+      "employeeId": "EMP001",
+      "name": "Arjun Reddy",
+      "age": 28,
+      "designation": "RPA Developer",
+      "department": "Automation",
+      "salary": 86300,
+      "currency": "INR",
+      "email": "arjun.reddy@company.com",
+      "isActive": true
+    },
+    {
+      "employeeId": "EMP002",
+      "name": "Sneha Verma",
+      "age": 31,
+      "designation": "Software Engineer",
+      "department": "Development",
+      "salary": 129000,
+      "currency": "INR",
+      "email": "sneha.verma@company.com",
+      "isActive": true
+    },
+    {
+      "employeeId": "EMP003",
+      "name": "Kiran Kumar",
+      "age": 30,
+      "designation": "QA Engineer",
+      "department": "Testing",
+      "salary": 78000,
+      "currency": "INR",
+      "email": "kiran.kumar@company.com",
+      "isActive": true
+    },
+    {
+      "employeeId": "EMP004",
+      "name": "Priya Sharma",
+      "age": 27,
+      "designation": "Business Analyst",
+      "department": "Business",
+      "salary": 92000,
+      "currency": "INR",
+      "email": "priya.sharma@company.com",
+      "isActive": true
+    },
+    {
+      "employeeId": "EMP005",
+      "name": "Rahul Verma",
+      "age": 35,
+      "designation": "Project Manager",
+      "department": "Management",
+      "salary": 155000,
+      "currency": "INR",
+      "email": "rahul.verma@company.com",
+      "isActive": true
+    },
+    {
+      "employeeId": "EMP006",
+      "name": "Anjali Mehta",
+      "age": 29,
+      "designation": "UI Developer",
+      "department": "Frontend",
+      "salary": 88000,
+      "currency": "INR",
+      "email": "anjali.mehta@company.com",
+      "isActive": true
+    },
+    {
+      "employeeId": "EMP007",
+      "name": "Vikram Singh",
+      "age": 33,
+      "designation": "DevOps Engineer",
+      "department": "Infrastructure",
+      "salary": 140000,
+      "currency": "INR",
+      "email": "vikram.singh@company.com",
+      "isActive": true
+    },
+    {
+      "employeeId": "EMP008",
+      "name": "Neha Patel",
+      "age": 26,
+      "designation": "HR Executive",
+      "department": "Human Resources",
+      "salary": 65000,
+      "currency": "INR",
+      "email": "neha.patel@company.com",
+      "isActive": true
+    },
+    {
+      "employeeId": "EMP009",
+      "name": "Suresh Naidu",
+      "age": 32,
+      "designation": "Database Administrator",
+      "department": "Database",
+      "salary": 118000,
+      "currency": "INR",
+      "email": "suresh.naidu@company.com",
+      "isActive": true
+    },
+    {
+      "employeeId": "EMP010",
+      "name": "Pooja Rani",
+      "age": 24,
+      "designation": "Support Engineer",
+      "department": "Support",
+      "salary": 54000,
+      "currency": "INR",
+      "email": "pooja.rani@company.com",
+      "isActive": true
+    }
+  ]
+}
